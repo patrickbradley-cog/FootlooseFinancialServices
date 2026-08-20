@@ -27,7 +27,7 @@ EndProject
 Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "FootlooseFS.Web.Client", "http://localhost:52389", "{5F8EF47E-4272-4EB6-B2D3-F88696C13512}"
 	ProjectSection(WebsiteProperties) = preProject
 		UseIISExpress = "true"
-		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5"
+		TargetFrameworkMoniker = ".NETFramework,Version%3Dv4.5.2"
 		Debug.AspNetCompiler.VirtualPath = "/localhost_52389"
 		Debug.AspNetCompiler.PhysicalPath = "FootlooseFS.Web.Client\"
 		Debug.AspNetCompiler.TargetPath = "PrecompiledWeb\localhost_52389\"
