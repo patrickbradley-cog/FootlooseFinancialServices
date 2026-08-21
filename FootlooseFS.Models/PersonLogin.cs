@@ -25,6 +25,9 @@ namespace FootlooseFS.Models
         [StringLength(64)]
         public string Salt { get; set; }
 
+        // Excluded from serialization because Person.Login already carries the association;
+        // serializing both sides makes the object graph cyclic
+        [IgnoreDataMember]
         public virtual Person Person { get; set; }
     }
 }

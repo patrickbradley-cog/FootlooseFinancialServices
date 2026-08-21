@@ -178,6 +178,7 @@
                 $('#search').hide();
             },
             error: function (jqXHR, textStatus, errorThrown) {
+                alert('Unable to load person ' + personID + ': ' + (errorThrown || textStatus));
             }
         });
     }

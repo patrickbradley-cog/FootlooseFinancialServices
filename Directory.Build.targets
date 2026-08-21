@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!-- The .NET Framework 4.5 targeting pack is no longer shipped with current
+       build tooling, so projects targeting v4.5 are built against v4.5.2. -->
+  <PropertyGroup Condition="'$(TargetFrameworkVersion)' == 'v4.5'">
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <TargetFrameworkMoniker>.NETFramework,Version=v4.5.2</TargetFrameworkMoniker>
+  </PropertyGroup>
+</Project>
